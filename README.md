@@ -2,7 +2,7 @@
 
 **Turn it on, close the door, walk away.** Your Bosch dishwasher starts later on its own, at whatever time you pick. No app needed.
 
-On many Bosch dishwashers in the US, the only way to delay the start is the Home Connect phone app. That's fine if you're the one person in the house with the app. It's not fine when your partner, your parents or the kids load the dishwasher, and nobody wants to install an app and remember to tap through it every night.
+On many Bosch dishwashers in the US, the only way to delay the start is the Home Connect phone app. That means opening the app and tapping through it every single night, which gets old fast. And when your partner, your parents or the kids load the dishwasher too, they all need the app and have to remember to use it.
 
 This little program fixes that. It runs on a computer at home and watches your dishwasher through Bosch's own Home Connect service. Here's how everyone in the house uses it:
 
