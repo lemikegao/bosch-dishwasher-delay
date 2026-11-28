@@ -1,0 +1,18 @@
+: clock 2026-11-28 01:29:20
+event: KEEP-ALIVE
+data:
+
+event: STATUS
+data: {"items":[{"key":"BSH.Common.Status.RemoteControlStartAllowed","value":true,"timestamp":1}]}
+
+event: NOTIFY
+data: {"items":[{"key":"BSH.Common.Setting.PowerState","value":"BSH.Common.EnumType.PowerState.On","timestamp":1}]}
+
+: sleep 10
+event: NOTIFY
+data: {"items":[{"key":"BSH.Common.Root.SelectedProgram","value":"Dishcare.Dishwasher.Program.Auto2","timestamp":1}]}
+
+event: STATUS
+data: {"items":[{"key":"BSH.Common.Status.DoorState","value":"BSH.Common.EnumType.DoorState.Closed","timestamp":1},{"key":"BSH.Common.Status.OperationState","value":"BSH.Common.EnumType.OperationState.Ready","timestamp":1}]}
+
+

@@ -1,0 +1,17 @@
+# private source copy (removed before publishing)
+_source/
+
+# settings, sign-in tokens and logs if BOSCH_DELAY_HOME points inside the repo
+config.json
+tokens.json
+state.json
+.tokens.lock
+task.xml
+*.log
+*.log.1
+*.tmp
+
+__pycache__/
+*.pyc
+.venv/
+.DS_Store

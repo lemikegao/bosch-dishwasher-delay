@@ -1,0 +1,20 @@
+: clock 2026-11-27 20:59:20
+: selected-options [{"key":"BSH.Common.Option.BaseProgram","value":"Dishcare.Dishwasher.Program.Auto2","displayvalue":"Auto"},{"key":"BSH.Common.Option.StartInRelative","value":0,"unit":"seconds"},{"key":"Dishcare.Dishwasher.Option.EnergySafe","value":false},{"key":"Dishcare.Dishwasher.Option.HygienePlus","value":"yes"},{"key":"Dishcare.Dishwasher.Option.HalfLoad","value":false},{"key":"Dishcare.Dishwasher.Option.EcoDry","value":true}]
+: program-options {"BSH.Common.Option.StartInRelative":{"type":"Int","constraints":{"min":0,"max":86400,"liveupdate":true}}}
+event: KEEP-ALIVE
+data:
+
+event: STATUS
+data: {"items":[{"key":"BSH.Common.Status.RemoteControlStartAllowed","value":true,"timestamp":1}]}
+
+event: NOTIFY
+data: {"items":[{"key":"BSH.Common.Setting.PowerState","value":"BSH.Common.EnumType.PowerState.On","timestamp":1}]}
+
+: sleep 10
+event: NOTIFY
+data: {"items":[{"key":"BSH.Common.Root.SelectedProgram","value":"BSH.Common.Program.Favorite.001","timestamp":1}]}
+
+event: STATUS
+data: {"items":[{"key":"BSH.Common.Status.DoorState","value":"BSH.Common.EnumType.DoorState.Closed","timestamp":1},{"key":"BSH.Common.Status.OperationState","value":"BSH.Common.EnumType.OperationState.Ready","timestamp":1}]}
+
+
