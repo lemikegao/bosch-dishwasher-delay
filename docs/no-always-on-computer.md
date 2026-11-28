@@ -16,7 +16,7 @@ If you already run [Home Assistant](https://www.home-assistant.io/), its Home Co
 
 ## 3. A free cloud service (not tested)
 
-> **Heads up:** we haven't run this one. We use the home version. If you build it, please share how it went in an [issue](../../../issues).
+> **Heads up:** we haven't run this one. We use the home version. Treat it as a starting point.
 
 Cloud services like Cloudflare Workers can run a small job every few minutes on a free plan, so nothing at home has to stay on. Check the current free-plan limits before you start.
 

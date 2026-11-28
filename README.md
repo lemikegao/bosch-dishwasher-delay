@@ -20,7 +20,7 @@ You pick the start time during setup. We use **12:00 AM**, so that's the default
 
 - **A Bosch dishwasher connected to Home Connect** (it's on Wi-Fi and shows up in the Home Connect app). We use a Bosch SHP65DC5N. Other Home Connect dishwashers should work too, though we haven't tried them.
 - **Remote Start set to "permanently on"** in the dishwasher's settings in the Home Connect app. Without it, Bosch won't let anything start the dishwasher remotely.
-- **A computer at home that stays on**: a Mac, a Windows PC, or a Raspberry Pi. It has to stay awake, because the dishwasher turns itself off after 10 minutes and the program needs to catch it before then. Don't have one? See [No always-on computer?](docs/no-always-on-computer.md). (We run it on a Mac. The Windows and Raspberry Pi setup is written but we haven't tried it yet, so tell us how it goes.)
+- **A computer at home that stays on**: a Mac, a Windows PC, or a Raspberry Pi. It has to stay awake, because the dishwasher turns itself off after 10 minutes and the program needs to catch it before then. Don't have one? See [No always-on computer?](docs/no-always-on-computer.md). (We run it on a Mac. The Windows and Raspberry Pi setup is written but we haven't tried it yet, so you may need to adjust it.)
 - **About 15 minutes**, once.
 
 ## Easiest setup: ask your AI agent
@@ -90,8 +90,8 @@ That's it. Next time someone turns on the dishwasher and closes the door, it'll 
 - **Your sign-in stays on your computer.** The program only talks to Bosch's Home Connect service (and ntfy, if you turn it on).
 - **Bosch limits each account to 1,000 requests a day.** The program uses a few dozen at most.
 
-## Help and ideas
+## Make it yours
 
-Something not working, or got it running on a different model? [Open an issue](../../issues). We'd love to hear about it.
+We're sharing this as a starting point, not a maintained product, so we won't be fixing bugs or adding features. Copy it, change it, and make it fit your house. If something doesn't work, an AI agent pointed at this repo can usually sort it out with you.
 
 MIT licensed. See [LICENSE](LICENSE).
