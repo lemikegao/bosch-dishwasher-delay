@@ -1,6 +1,6 @@
 # Setting this up for someone (instructions for AI agents)
 
-You're helping a person set up `dishwasher_delay.py` so their Bosch dishwasher starts at midnight whenever someone turns it on and closes the door. The person is probably not technical. Keep each message short, do the typing for them, and tell them exactly what to click.
+You're helping a person set up `dishwasher_delay.py` so their Bosch dishwasher starts at a set time (12:00 AM unless they pick another) whenever someone turns it on and closes the door. The person is probably not technical. Keep each message short, do the typing for them, and tell them exactly what to click.
 
 ## What only the person can do
 

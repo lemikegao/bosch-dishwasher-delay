@@ -1,6 +1,6 @@
-# Bosch Dishwasher Midnight Start
+# Bosch Dishwasher Auto Delay Start
 
-**Turn it on, close the door, walk away.** Your Bosch dishwasher starts at midnight on its own, no app needed.
+**Turn it on, close the door, walk away.** Your Bosch dishwasher starts later on its own, at whatever time you pick. No app needed.
 
 On many Bosch dishwashers in the US, the only way to delay the start is the Home Connect phone app. That's fine if you're the one person in the house with the app. It's not fine when your partner, your parents or the kids load the dishwasher, and nobody wants to install an app and remember to tap through it every night.
 
@@ -8,11 +8,11 @@ This little program fixes that. It runs on a computer at home and watches your d
 
 | You do this | The dishwasher does this |
 |---|---|
-| Turn it on and close the door | Waits and starts at **12:00 AM** |
+| Turn it on and close the door | Waits and starts at **your start time** |
 | Turn it on, press **Start**, close the door | Runs **right away**, like normal |
 | Close the door without turning it on | Nothing |
 
-Loads started between midnight and 6 AM run right away instead of waiting a whole day. You can change both times.
+You pick the start time during setup. We use **12:00 AM**, so that's the default, but 10 PM, 2 AM or anything else works. Loads started between your start time and 6 AM run right away instead of waiting a whole day (you can change the 6 AM cutoff in `config.json`).
 
 > We built this for our own house, and it runs our dishwasher every night. It's a free, unofficial side project, not made by or connected to Bosch.
 
@@ -27,7 +27,7 @@ Loads started between midnight and 6 AM run right away instead of waiting a whol
 
 If you use an AI coding agent (Claude Code, Codex, Cursor and similar), point it at this repo and say:
 
-> Set up the Bosch dishwasher midnight start on this computer.
+> Set up the Bosch dishwasher auto delay start on this computer.
 
 It follows [AGENTS.md](AGENTS.md) and walks you through the two parts only you can do: making a free Bosch developer account and signing in.
 
@@ -55,7 +55,7 @@ Then close and reopen the window.
 
 1. Go to [developer.home-connect.com](https://developer.home-connect.com/), click **Sign up**, and confirm your email.
 2. Go to **Applications** → **Register Application** and fill in:
-   - **Application ID:** anything, like `dishwasher-midnight`
+   - **Application ID:** anything, like `dishwasher-delay`
    - **OAuth Flow:** `Device Flow`
    - **Home Connect User Account for Testing:** the email you use in the Home Connect app
    - **Success Redirect:** leave it blank
@@ -68,11 +68,11 @@ Then close and reopen the window.
 uv run dishwasher_delay.py setup
 ```
 
-Paste your Client ID and Client Secret when it asks. It then gives you a Bosch link: open it, sign in with your **Home Connect app** account, and approve. Setup finds your dishwasher and offers to start the program automatically whenever the computer turns on. Say yes.
+Paste your Client ID and Client Secret when it asks. It then gives you a Bosch link: open it, sign in with your **Home Connect app** account, and approve. Setup finds your dishwasher, asks what time you'd like it to start (press Enter for 12:00 AM), and offers to start the program automatically whenever the computer turns on. Say yes.
 
 **5. Keep the computer awake.** Set it to never sleep. On a Mac: System Settings → Energy (or Battery → Options on a laptop) → turn on "Prevent automatic sleeping". A laptop also needs to stay plugged in with the lid open. On Windows: Settings → System → Power → set Sleep to "Never".
 
-That's it. Next time someone turns on the dishwasher and closes the door, it'll start at midnight.
+That's it. Next time someone turns on the dishwasher and closes the door, it'll start at your chosen time.
 
 ## Everyday stuff
 
@@ -85,7 +85,7 @@ That's it. Next time someone turns on the dishwasher and closes the door, it'll 
 ## Good to know
 
 - **It always uses the Auto cycle.** Bosch doesn't let outside programs start Favorites, and some cycles (like Intensive) can't be started remotely at all, so those fall back to Auto. Buttons you pressed on the panel, like Extra Dry, may not carry over.
-- **Opening the door during the wait is fine.** The midnight start stays set.
+- **Opening the door during the wait is fine.** The delayed start stays set.
 - **If you see a message to sign in again,** run `uv run dishwasher_delay.py setup` again. Bosch's sign-in normally renews itself every day without you doing anything.
 - **Your sign-in stays on your computer.** The program only talks to Bosch's Home Connect service (and ntfy, if you turn it on).
 - **Bosch limits each account to 1,000 requests a day.** The program uses a few dozen at most.
